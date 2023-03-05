@@ -1,0 +1,2 @@
+- [repo home](https://github.com/Alex-Rafter/wiki/)
+- [wiki home](https://github.com/Alex-Rafter/wiki/wiki)
