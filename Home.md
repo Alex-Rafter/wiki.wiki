@@ -10,4 +10,4 @@ The basic idea is to keep using Simplenote for rough drafts and private notes, a
 
 ....
 
-
+## About Me
